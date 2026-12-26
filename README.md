@@ -10,6 +10,12 @@
 
 حوالي 430 ميغا. فيه 7 أيام تجربة، ومن بعد خاصو كود التفعيل.
 
+## شوف كيفاش كيخدم
+
+الشرح كامل بالدارجة (9 دقايق): [فيديو الشرح](https://youtu.be/ORfLTidS0v8) · الإشهار (دقيقة): [فيديو الإشهار](https://youtu.be/SFcM4mxsHO0)
+
+[![فيديو الشرح](images/tutorial.jpg)](https://youtu.be/ORfLTidS0v8)
+
 ## شنو كيدير
 
 - كيقص الصورة على القياس بوحدو: البطاقة الوطنية، الباسبور، البيرمي، الفيزا، المدرسة.
@@ -52,7 +58,7 @@
 
 ## التواصل
 
-واتساب: [00212702419492](https://wa.me/212702419492) · الإيميل: meissour@gmail.com
+واتساب: [00212702419492](https://wa.me/212702419492) · الإيميل: meissour@gmail.com · [قناة يوتيوب](https://www.youtube.com/@Studio.Photo.Identite)
 
 </div>
 
@@ -63,6 +69,8 @@
 **Studio Photo** est un logiciel Windows pour les photos d'identité et de visa : recadrage automatique au bon format, changement de fond, retouche naturelle, reflets de lunettes atténués, costumes, planches 10×15 et impression à la taille réelle. Le travail de base se fait sans internet.
 
 **[⬇ Télécharger](../../releases/latest/download/StudioPhoto-Setup.exe)** (environ 430 Mo) : 7 jours d'essai, puis un code d'activation. Windows 10 ou 11, 64 bits.
+
+Vidéo : [tutoriel complet (en darija)](https://youtu.be/ORfLTidS0v8)
 
 Contact WhatsApp : [00212702419492](https://wa.me/212702419492)
 
